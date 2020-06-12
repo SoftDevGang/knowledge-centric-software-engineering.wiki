@@ -1,0 +1,5 @@
+Other domains have dealt with the need of storing knowledge in a way that is easy to cross-reference and recover. This is an incomplete list of domains that could be researched:
+
+* Library systems: before computers, librarians had to store information about books. The [Dewey decimal classification](https://en.wikipedia.org/wiki/Dewey_Decimal_Classification) is a way to deal with these problems, but I only know it by name
+* Ethnography: ethnography is dealing with multidimensional knowledge about cultural artefacts of various populations and subgroups. No idea how they do it though
+* Semantic web: an attempt to classify information from the web in a format that can be used for reasoning. It uses the concept of an ontology, which is fundamentally a collection of terms and relations with specific properties. Given multiple terms, new terms can be inferred through relations. See [w3schools](https://www.w3schools.com/XML/xml_rdf.asp) for an example of RDF, the representation language used.
