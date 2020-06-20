@@ -1,0 +1,1 @@
+Steve Pinker on Design of Language - how the semantic model stored in the brain translates to linear sentences: [https://youtu.be/OV5J6BfToSw?t=1543](https://youtu.be/OV5J6BfToSw?t=1543)
