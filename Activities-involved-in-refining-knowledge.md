@@ -12,7 +12,7 @@ Please note that for the sake of brevity we do not discuss here about the activi
 
 We can store knowledge in a few different mediums:
 
-* **human brain**: very capable, but lossy
+* **human brain**: very capable, but lossy (aka forgetful)
 * **documents**: included here are paper documents, digital documents, diagrams etc. - anything that is not executable
 * **code**: very precise, but difficult to get to and difficult to use for recovering certain types of knowledge
 
@@ -20,7 +20,7 @@ We can store knowledge in a few different mediums:
 
 Knowledge transfer can happen between any of the knowledge storage:
 
-* from human brain to human brain: also called communication :p, it is fundamental since ideas appear in a human brain (for now) but lossy in nature
+* from human brain to human brain: also called communication :p, it is fundamental since ideas appear in a human brain (for now) but lossy in nature (see the telephone game)
 * from document to human brain: also called reading :p, even more lossy in nature than communication unless the documents are written in a very precise manner (thus approaching code)
 * from human brain to document: also called writing :p. Obviously helpful, but see reading.
 * from document to code: I mean there were attempts to generate code from diagrams, but the issue is that the diagrams have to be as precise as the code, so why not write code instead?
