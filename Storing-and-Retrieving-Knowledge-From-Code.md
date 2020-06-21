@@ -1,0 +1,3 @@
+Code is a very precise way to store knowledge, because it has to run on a computer. 
+
+The code contains all the necessary knowledge about a specific algorithm, and about the way it should run (eg. configuration files). However, parts of the knowledge are not necessarily stored in code (eg. why we decided to implement like this), and parts of the knowledge are difficult to retrieve from code (eg. workflows or reasons for evolution).
