@@ -10,6 +10,8 @@ Please note that for the sake of brevity we do not discuss here about the activi
 
 ## Storing Knowledge
 
+A good way to think about knowledge storage is by imagining the sets of questions that can be answered by various storage mediums.
+
 We can store knowledge in a few different mediums:
 
 * **human brain**: very capable, but lossy (aka forgetful)
