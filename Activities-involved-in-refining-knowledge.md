@@ -16,7 +16,9 @@ We can store knowledge in a few different mediums:
 
 * **human brain**: very capable, but lossy (aka forgetful)
 * **documents**: included here are paper documents, digital documents, diagrams etc. - anything that is not executable
+* **source control**: very precise in terms of code change sets, but the precision of reasoning for a specific change depends on the precision of comments written upon change
 * **code**: very precise, but difficult to get to and difficult to use for recovering certain types of knowledge
+* **tools**: TBD
 
 ## Transferring knowledge
 
