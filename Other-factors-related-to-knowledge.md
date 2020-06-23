@@ -1,17 +1,17 @@
 When considering large amounts of information/ knowledge we have to think of
 
-## Redundancy of the Information
+## Redundancy of the information
 
-## Information to Noise ratio
+## Information to noise ratio
 
-### Technical Noise, e.g. Markup or syntax in code
+### Technical noise, e.g. markup or syntax in code
 
 ## Ways to access the information
 
-### Random Access
+### Random access
 
 ### Navigability
 
-### Taxonomy
+### Taxonomy / Tags
 
 ### Searchability
