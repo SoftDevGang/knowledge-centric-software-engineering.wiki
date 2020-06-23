@@ -21,7 +21,10 @@ Knowledge is stored in code in a few ways:
 * Names
 * Sequence of instructions
 * Meta text: white space, punctuation
+* Layout and symmetry (e.g. if/else versus guard clause)
+* Grouping: order of declarations, blocks, scopes
 * Relationships: delegate, inherit etc.
+* Code Comments
 
 Unfortunately, every one of these means can be done in a way that obfuscates knowledge. Names can be meaningless or misleading, the sequences of instructions can be garbled in various ways, the meta text can be misleading, and the relationships can be random.
 
