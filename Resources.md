@@ -1,3 +1,3 @@
 Steven Pinker on Design of Language - how the semantic network stored in the brain translates to linear sentences: [https://youtu.be/OV5J6BfToSw?t=1543](https://youtu.be/OV5J6BfToSw?t=1543)
 
-Peter Kofler - IT Systems for Knowledge Management used in Software Engineering - very old guest presentation for a some bachelor thingy students in 2010 https://www.slideshare.net/pkofler/it-systems-for-knowledge-management-used-in-software-engineering
+Peter Kofler - IT Systems for Knowledge Management used in Software Engineering - very old guest presentation for a some bachelor thingy students in 2010 https://www.slideshare.net/pkofler/it-systems-for-knowledge-management-used-in-software-engineering - although this is not focused on the code itself
