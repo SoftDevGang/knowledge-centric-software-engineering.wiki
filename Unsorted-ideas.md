@@ -1,0 +1,13 @@
+## Relation Estimation error - knowledge entropy
+
+EstimationError ~ F(knowledge entropy), if you look at the team + code as a knowledge system
+
+## Recover knowledge from the code
+
+A tool can be imagined to:
+
+* Extract names
+* Classify names into misleading, imprecise, precise
+* Identify synonyms
+* Compare with domain names
+* Perhaps: create renaming rules and apply them to code
