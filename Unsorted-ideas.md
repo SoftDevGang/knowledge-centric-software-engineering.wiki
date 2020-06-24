@@ -21,3 +21,7 @@ Technical Details
 Architecture
 
 How to build the product
+
+## 
+
+Where to store the knowledge
