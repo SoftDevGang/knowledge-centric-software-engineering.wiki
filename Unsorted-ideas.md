@@ -40,4 +40,4 @@ Eg. every month everyone in the team tells the story of what the product does
 
 ## Limit of memory
 
-20.000 lines of code a person can remember
+20.000 lines of code a person can manage with language
