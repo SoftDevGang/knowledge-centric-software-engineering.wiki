@@ -11,3 +11,13 @@ A tool can be imagined to:
 * Identify synonyms
 * Compare with domain names
 * Perhaps: create renaming rules and apply them to code
+
+## Additional types of knowledge
+
+Configuration
+
+Technical Details
+
+Architecture
+
+How to build the product
