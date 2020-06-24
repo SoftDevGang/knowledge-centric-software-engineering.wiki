@@ -37,3 +37,7 @@ Stability
 Handle knowledge in code as we handle history by managing cultural story telling.
 
 Eg. every month everyone in the team tells the story of what the product does
+
+## Limit of memory
+
+20.000 lines of code a person can remember
