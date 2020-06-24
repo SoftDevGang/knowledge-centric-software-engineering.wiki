@@ -12,7 +12,7 @@ A tool can be imagined to:
 * Compare with domain names
 * Perhaps: create renaming rules and apply them to code
 
-## Additional types of knowledge
+## Additional types of knowledge (currently not included)
 
 Configuration
 
