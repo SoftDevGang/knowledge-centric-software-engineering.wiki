@@ -12,3 +12,24 @@ So if you take your code remove comments, literals, block some very common words
 * Is "string" in your words top 10 ? - Congratulations if you write text processing software, otherwise in might be a bad smell.
 * Are you writing API or a library so you should see word "public" in front rows. If you are not working on a library or API, the word public might be a signal to think on better protection.
 * Do you see your classes at first glance or are they far away in background? Behind "int", "byte", "array" etc.? Is your code in your domain language?
+
+## Word list (Work in progress)
+
+(Alex) I played a little with command line tools to get a list of words. Needs a bit more work, but this works on a C++ code sample:
+
+~~~~
+
+#!/usr/bin/env bash 
+FOLDER=PATH_TO_SOURCE_CODE_FILES
+FILE=./temp.txt
+KEYWORDS=../word_cloud/keywords.txt
+# Remove comments from C++ code
+g++ -fpreprocessed -dD -E -P -w $FOLDER/* > $FILE
+
+# Get all words and sort them
+grep -o -E '\w+' $FILE |  sort -u -f -o all_words.txt
+
+# Eliminate keywords
+grep -v -f $KEYWORDS all_words.txt > words.txt
+
+~~~~
