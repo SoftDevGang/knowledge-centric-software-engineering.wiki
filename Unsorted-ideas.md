@@ -22,6 +22,12 @@ Architecture
 
 How to build the product
 
-## 
+## Cyrille Martraire - Living Documentation
 
-Where to store the knowledge
+Location (Where to store the knowledge)
+
+Abstraction Level
+
+Authority
+
+Stability
