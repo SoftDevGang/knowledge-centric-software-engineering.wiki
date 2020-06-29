@@ -12,6 +12,22 @@ We propose the following process to be tested:
 
 Ideally use a visual way to show the map.
 
+## What to observe on the map
+
+We expect a few things to become apparent on the knowledge transfer map:
+
+* long chains of knowledge transfer (the telephone game effect)
+* outdated or misleading knowledge stored in documents or diagrams
+* knowledge stored in an obfuscated manner in code
+* missing knowledge, requiring either additional documentation or structured knowledge transfer
+
+Once these issues become apparent on the knowledge transfer map, a few optimizations can be attempted, such as:
+
+* bring the knowledge within the team or within the easy reach of the team
+* refactor the code to express the knowledge in a clearer manner
+* add automated tests to the code to document by examples the behaviours of the code
+* add more documentation artefacts related to design, architecture, configuration, deployment, runtime etc.
+
 ## Inspiration
 
 This process is adapted from [value stream mapping](https://www.wikipedia.com/en/Value-stream_mapping). The simplified visual representation of a value stream map can be used to represent knowledge storage and knowledge artifacts.
